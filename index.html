@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafecity · Café de especialidad de Villa Rica</title>
+<meta name="description" content="Café de especialidad de Villa Rica, en grano o molido, en 250 g y 1 kg. Pide sin registrarte o por WhatsApp.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main id="main">
+  <section class="hero">
+    <h1>Café de especialidad de Villa Rica, tostado por su fundador</h1>
+    <p>Granos seleccionados con los parámetros de la SCA, tostados en pequeños lotes y molidos según tu método. En grano o molido, en 250 g y 1 kg.</p>
+    <a class="btn" href="#cafes">Elegir mi café</a>
+  </section>
+  <section id="cafes" aria-labelledby="cafes-title">
+    <div class="section-head">
+      <h2 id="cafes-title">Nuestros cafés</h2>
+      <label for="roast-filter">Filtrar por tueste
+        <select id="roast-filter" data-testid="roast-filter">
+          <option value="todos">Todos</option>
+          <option value="medio-claro">Medio-claro</option>
+          <option value="medio">Medio</option>
+          <option value="medio-oscuro">Medio-oscuro</option>
+        </select>
+      </label>
+    </div>
+    <div id="catalog" class="grid" aria-live="polite"></div>
+  </section>
+  <section id="como-pedir" aria-labelledby="pedir-title">
+    <h2 id="pedir-title">Cómo pedir</h2>
+    <ol class="steps">
+      <li><strong>Elige tu café</strong>, la presentación y la molienda para tu método.</li>
+      <li><strong>Compra sin registrarte</strong> o envíanos tu pedido por WhatsApp con un clic.</li>
+      <li><strong>Paga con Yape, Plin, transferencia o contra entrega.</strong> Envío a todo Lima: S/ 10, gratis desde S/ 100.</li>
+    </ol>
+  </section>
+</main>
+<footer id="site-footer" class="footer"></footer>
+<script src="data.js"></script>
+<script src="cart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
