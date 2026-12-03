@@ -1,0 +1,74 @@
+{
+  "generado_desde": "data.js",
+  "calificacion": {
+    "tipo_cliente": {
+      "etiqueta": "Tipo de cliente",
+      "requerido": true,
+      "opciones": [
+        "Cafetería",
+        "Restaurante u hotel",
+        "Oficina o empresa",
+        "Tienda o distribuidor",
+        "Persona (regalo o evento)"
+      ]
+    },
+    "volumen": {
+      "etiqueta": "Consumo o cantidad aproximada",
+      "requerido": true,
+      "opciones": [
+        "Menos de 2 kg al mes",
+        "De 2 a 5 kg al mes",
+        "De 5 a 15 kg al mes",
+        "Más de 15 kg al mes",
+        "Pedido único (regalos o evento)"
+      ]
+    },
+    "uso": {
+      "etiqueta": "Para qué lo usarán",
+      "requerido": false,
+      "opciones": [
+        "Espresso y bebidas con leche",
+        "Filtrados (V60, Chemex)",
+        "Cafetera de filtro",
+        "Prensa o moka",
+        "Regalo"
+      ]
+    },
+    "plazo": {
+      "etiqueta": "Plazo",
+      "requerido": false,
+      "opciones": [
+        "Esta semana",
+        "Este mes",
+        "En 1 a 3 meses",
+        "Solo estoy comparando"
+      ]
+    }
+  },
+  "prioritarios": [
+    "De 5 a 15 kg al mes",
+    "Más de 15 kg al mes"
+  ],
+  "etiqueta_prioridad": "[Pedido mayorista]",
+  "segmentos": [
+    {
+      "id": "hogar",
+      "nombre": "Para tu casa",
+      "cafes": 4
+    },
+    {
+      "id": "cafeterias",
+      "nombre": "Cafeterías y restaurantes",
+      "cafes": 2
+    },
+    {
+      "id": "oficinas",
+      "nombre": "Oficinas y empresas",
+      "cafes": 3
+    }
+  ],
+  "limites": {
+    "nombre_min": 3,
+    "mensaje_max": 2000
+  }
+}

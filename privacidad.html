@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso de privacidad · Cafecity</title>
+<meta name="description" content="Qué datos trata la demo de Cafecity, para qué, y por qué no usa cookies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="privacy">
+<header id="site-header"></header>
+<main id="main" class="page wrap prose">
+  <nav class="crumbs" aria-label="Migas de pan"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Aviso de privacidad</span></li></ol></nav>
+  <h1>Aviso de privacidad</h1>
+  <p class="lead">Este texto describe exactamente lo que hace esta demo. Se redactó como lo pide la Ley N.º 29733 de Protección de Datos Personales del Perú; en un sitio real, debe revisarlo un abogado.</p>
+  <h2>Qué datos se tratan</h2>
+  <ul>
+    <li><strong>Carrito y pedido:</strong> el carrito se guarda en tu navegador (localStorage). Los datos de entrega del pedido se guardan solo durante la sesión (sessionStorage) para mostrarte la confirmación. No se envían a ningún servidor.</li>
+    <li><strong>Formulario de cotización:</strong> tu nombre, correo y celular se usan solo para armar el mensaje que tú decides enviar por correo o WhatsApp. La demo no los guarda; solo guarda en tu navegador las respuestas de calificación (tipo de cliente, consumo, uso, plazo) y la página de origen, para el panel de métricas.</li>
+    <li><strong>Analítica:</strong> <span id="estado-analitica">Hoy esta demo no carga ningún script de analítica de terceros.</span> Los botones de contacto llevan atributos de medición; en esta demo, las visitas y los clics se guardan solo en tu navegador para el <a href="metricas.html">panel de métricas</a>, donde puedes borrarlos.</li>
+  </ul>
+  <h2>Cookies</h2>
+  <p>Ninguna. El sitio no escribe cookies ni muestra un banner de consentimiento porque no lo necesita. Si se activara la analítica en producción, se usaría Umami Cloud, que no usa cookies: cuenta páginas visitadas y botones pulsados de forma agregada.</p>
+  <h2>Para qué</h2>
+  <p>Para mejorar el sitio y saber qué páginas y qué canales traen las consultas. Solo se consultan totales.</p>
+  <h2>Encargados del tratamiento</h2>
+  <p>En producción: el proveedor de analítica (Umami Cloud) y la región de sus servidores, que se elige al crear la cuenta y se declara aquí. En esta demo: ninguno.</p>
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación o supresión de tus datos escribiendo a pedidos@cafecity.example (dirección de demostración). En esta demo puedes borrar todo lo guardado desde el <a href="metricas.html">panel de métricas</a>.</p>
+</main>
+<footer id="site-footer" class="footer"></footer>
+<script src="data.js"></script>
+<script src="analitica.js"></script>
+<script src="cart.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
